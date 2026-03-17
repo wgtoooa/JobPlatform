@@ -1,0 +1,15 @@
+job-platform/
+cmd/
+api/
+worker/
+scheduler/
+internal/
+domain/
+storage/
+service/
+transport/
+config/
+migrations/
+docker/
+docker-compose.yml
+README.md
